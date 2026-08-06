@@ -1,10 +1,12 @@
-# DEF CON Workshop: Practical Android App Security Testing with OWASP MAS
+# DEF CON 34 Workshop: Practical Android App Security Testing with OWASP MAS
 
 **Speaker:** Sven Schleier
 
 **Session type:** Workshop
 
 **Duration:** 90 minutes
+
+See the schedule of the Mobile Hacking Community: https://mobilehackingcommunity.com/schedule/
 
 ## Abstract
 
