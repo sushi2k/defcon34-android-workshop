@@ -1,6 +1,6 @@
 # 01 — Tools Setup
 
-Install the tooling below ideally **before** the workshop. This file links to the official setup instructions only — follow each project's own docs for your OS.
+Install the tooling to follow all labs in the workshop. This file links to the official setup instructions only — follow each project's own docs for your OS.
 
 ## Platform Support
 

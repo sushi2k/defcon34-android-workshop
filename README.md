@@ -11,7 +11,7 @@ See the schedule of the Mobile Hacking Community: https://mobilehackingcommunity
 ## Abstract
 
 Mobile app testing has many pitfalls, and a structured approach is needed to get a holistic picture of the attack surface. The [OWASP Mobile Application Security (MAS)](https://mas.owasp.org/) project supports you with exactly that. This hands-on workshop gives a practical
-introduction to the MAS ecosystem — the standard, the mobile weaknesses, and how to test them. You'll run test cases and demos for Android in action, covering static analysis, and learn how to perform a mobile penetration test.
+introduction to the MAS ecosystem — the standard, the mobile weaknesses, and how to test them.
 
 ## Learning Objectives
 
@@ -35,4 +35,6 @@ Complete the guide to do the labs in the workshop:
 
 ## References
 
-- OWASP MAS project: https://mas.owasp.org
+- [OWASP MAS project](https://mas.owasp.org)
+- [jadx](https://github.com/skylot/jadx)
+- [APKLeaks](https://github.com/dwisiswant0/apkleaks)
